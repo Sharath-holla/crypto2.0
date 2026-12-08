@@ -71,3 +71,6 @@ Thumbs.db
 /audit_fix_review.diff
 /crypto2.0-project-handoff-*.tar.gz
 /project_hold_20260906/
+
+# C++ backtester build output
+cpp/pl_backtester/build/
